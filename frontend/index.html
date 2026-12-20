@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Developer Toolbox</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <h1 id="homeTitle">Developer Toolbox</h1>
+            <div class="container" id="container">
+    
+                <div class="panel">
+                    <h2>JSON / YAML Input</h2>
+                    <textarea id="user_input"></textarea>
+                </div>
+            
+                <div class="panel">
+                    <h2>YAML Output</h2>
+                    <textarea id="YAML_input" readonly></textarea>
+                </div>
+            
+            </div>
+
+            <div class="container2" id="container2">
+    
+                <div class="panel">
+                    <h2>TEXT</h2>
+                    <textarea id="user_ai"></textarea>
+                </div>
+            
+                <div class="panel">
+                    <h2>TOKEN INFO</h2>
+                    <textarea id="ai_output" readonly></textarea>
+                </div>
+            
+            </div>
+
+
+
+
+            <div class="container3" id="container3">
+
+            <h2>MCU Net</h2>
+
+            <div id="mcu-list">
+                <button id="device1">Device 1</button>
+                <button id="device2">Device 2</button>
+                <button id="device3">Device 3</button>
+            </div>
+
+            <div class="CLI_output" id="CLI_output">
+                <textarea id="output" readonly></textarea>
+                <button id="exit">Exit Terminal</button>
+            </div>
+
+           </div>
+
+
+
+
+            
+            <div class="buttons" id="buttons">
+                <button id="btn_convert">Convert</button>
+                <button id="btn_clear">Clear</button>
+            </div>
+
+            <div class="buttonsAI" id="buttonsAI">
+                <button id="btn_token">Token Info</button>
+            </div>
+
+            <div class="home-buttons" id="home-buttons">
+
+                <button id ="jsonandyaml">YAML Tool</button>
+                <button id="convert">Guide</button>
+                <button id="ai">GPT Tokens</button>
+                <button id="mcu_net">MCU Net</button>
+            
+            </div>
+            <button id="home">Home</button>
+
+            <div class="scrollBox" id="scrollBox" >
+
+                <p>
+        
+                Developer Toolbox is a browser-based utility application built in JavaScript.
+        
+                </p>
+        
+                <p>
+        
+                It contains multiple tools used for data formatting, conversion, and analysis.
+        
+                </p>
+        
+                <h3>JSON/YAML Tool</h3>
+        
+                <p>
+        
+                Converts JSON into YAML and validates and reformats YAML
+                input using the js-yaml parser.
+                Enter data in the input panel and press Convert to view
+                the formatted output or syntax errors.
+        
+                </p>
+        
+                <h3>Guide</h3>
+        
+                <p>
+        
+                Provides instructions for using the available developer tools.
+        
+                </p>
+        
+                <h3>AI Token System</h3>
+        
+                <p>
+        
+                Estimates token usage based on text length. Useful for understanding API costs and prompt size.
+                Enter your text and press 'Token Info' to get data on your prompt analysis.
+        
+                </p>
+
+                <h3>Running the Application</h3>
+                <p>
+        
+                  Open index.html in a web browser to launch the application.
+                  An internet connection is required to load the YAML parser
+                  from the CDN.
+                   
+                </p>
+    
+        
+            </div>
+            <script src="https://cdn.jsdelivr.net/npm/js-yaml/dist/js-yaml.min.js"></script>
+            <script src="script.js"></script>
+            </body>
+    </html>
+
