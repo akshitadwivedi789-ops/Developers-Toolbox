@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 40px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+/* Tool containers */
+
+.container,
+.container2,
+.container3 {
+    width: 100%;
+    max-width: 1200px;
+
+    display: flex;
+    gap: 20px;
+}
+
+.panel {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.panel h2 {
+    color: #cbd5e1;
+}
+
+/* Input and output panels */
+
+textarea {
+    width: 100%;
+    height: 450px;
+    resize: none;
+
+    background: #1e293b;
+    color: white;
+
+    border: 1px solid #334155;
+    border-radius: 12px;
+
+    padding: 15px;
+
+    font-size: 14px;
+    font-family: Consolas, monospace;
+}
+
+textarea:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+#YAML_input,
+#ai_output {
+    background: #0b1220;
+    color: #a7f3d0;
+}
+
+/* Tool buttons */
+
+.buttons,
+.buttonsAI {
+    margin-top: 20px;
+
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 12px 24px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #2563eb;
+    color: white;
+
+    cursor: pointer;
+    font-weight: bold;
+
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+/* Home navigation */
+
+#home {
+    margin-top: 20px;
+    background: #1cb367;
+}
+
+#home:hover {
+    background: #15803d;
+}
+
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.home-buttons button {
+    padding: 14px 22px;
+
+    background: #1e293b;
+    color: #e2e8f0;
+
+    border: 1px solid #334155;
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.home-buttons button:hover {
+    background: #243044;
+    border-color: #3b82f6;
+
+    transform: translateY(-3px);
+}
+
+/* Guide */
+
+.guidePanel {
+    width: 100%;
+    max-width: 900px;
+}
+
+.scrollBox {
+    width: 100%;
+    max-width: 900px;
+    height: 450px;
+
+    overflow-y: auto;
+
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+
+    padding: 20px;
+}
+
+.scrollBox h3 {
+    margin-top: 20px;
+    color: #3b82f6;
+}
+
+.scrollBox p {
+    margin: 10px 0;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+/* MCU Net */
+
+.container3 {
+    flex-direction: column;
+    align-items: center;
+}
+
+.container3 .panel {
+    width: 100%;
+}
+
+#mcu-list {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 20px;
+    margin: 20px 0;
+}
+
+#mcu-list button {
+    min-width: 200px;
+
+    background: #1e293b;
+    color: #e2e8f0;
+
+    border: 1px solid #334155;
+    border-radius: 12px;
+
+    padding: 18px;
+
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+
+#mcu-list button:hover {
+    background: #243044;
+    border-color: #34d399;
+    color: #a7f3d0;
+
+    transform: translateY(-3px);
+}
+
+/* Network terminal */
+
+.CLI_output {
+    width: 100%;
+    max-width: 1200px;
+}
+
+#output,
+#serial_monitor {
+    width: 100%;
+    height: 450px;
+
+    background: #080e19;
+    color: #34d399;
+
+    border: 1px solid #334155;
+    border-radius: 12px;
+
+    padding: 20px;
+
+    font-family: Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#output:focus,
+#serial_monitor:focus {
+    border-color: #34d399;
+}
+
+/* Exit terminal */
+
+#exit {
+    margin-top: 15px;
+
+    background: #1e293b;
+    color: #e2e8f0;
+
+    border: 1px solid #334155;
+}
+
+#exit:hover {
+    background: #991b1b;
+    border-color: #ef4444;
+}
+
+/* Scrollbars */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 8px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    .container,
+    .container2 {
+        flex-direction: column;
+    }
+
+    textarea {
+        height: 300px;
+    }
+
+    #mcu-list {
+        flex-direction: column;
+    }
+
+    #mcu-list button {
+        width: 100%;
+    }
+
+    #output,
+    #serial_monitor {
+        height: 350px;
+    }
+
+    .home-buttons {
+        gap: 10px;
+    }
+}
