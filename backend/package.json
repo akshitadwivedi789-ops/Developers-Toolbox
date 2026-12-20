@@ -2,10 +2,10 @@
   "name": "developers-toolbox",
   "version": "1.0.0",
   "description": "WebSocket backend for Developer Toolbox MCU Net",
-  "main": "kiwiNetServer.js",
+  "main": "MCU_NetServer.js",
   "private": true,
   "scripts": {
-    "start": "node kiwiNetServer.js"
+    "start": "node MCU_NetServer.js"
   },
   "dependencies": {
     "express": "^5.2.1",
