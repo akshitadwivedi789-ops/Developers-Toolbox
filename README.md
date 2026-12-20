@@ -78,14 +78,14 @@ The JSON/YAML converter and token analyser operate independently of the backend.
 Developers-Toolbox/
 ├── frontend/
 │   ├── index.html
-│   ├── DTstyle.css
-│   └── DTscript.js
+│   ├── style.css
+│   └── script.js
 ├── backend/
-│   ├── server.js
+│   ├── MCU_NetServer.js
 │   ├── package.json
 │   └── package-lock.json
-├── examples/
-│   └── esp32_client.ino
+├── example/
+│   └── esp32s3_client.cpp
 ├── .gitignore
 └── README.md
 ```
@@ -96,7 +96,13 @@ Developers-Toolbox/
 - Node.js 18 or later
 - npm
 - Internet connection for loading js-yaml
-- ESP32 and WebSocketsClient library (optional)
+
+Optional requirements for microcontroller communication:
+
+- ESP32
+- PlatformIO
+- Arduino framework
+- WebSocketsClient library
 
 ## Installation and Usage
 
@@ -126,9 +132,19 @@ The JSON/YAML converter and token analyser can be used without starting the back
 
 ## Microcontroller Communication
 
-An example ESP32 client is provided in the examples directory.
+An example ESP32 WebSocket client is provided in `examples/esp32_client.cpp`.
 
-Configure the Wi-Fi credentials and server IP address before uploading the example to the microcontroller.
+To use the example:
+
+1. Create an ESP32 PlatformIO project using the Arduino framework.
+2. Install the WebSockets library by Markus Sattler.
+3. Copy the example source code into `src/main.cpp`.
+4. Configure the Wi-Fi credentials and server IP address.
+5. Start the Node.js backend.
+6. Compile and upload the example to the ESP32.
+7. Open MCU Net in Developer Toolbox.
+
+The ESP32 and backend host must be connected to the same trusted local network.
 
 Messages should follow the device identifier format:
 
@@ -139,6 +155,8 @@ Device3: 120
 ```
 
 Select the corresponding device in MCU Net to monitor its incoming messages.
+
+The provided example sends a sample message once per second while connected.
 
 ## Development Objectives
 
